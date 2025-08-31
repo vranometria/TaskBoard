@@ -1,11 +1,11 @@
 import { createRouter, createWebHashHistory } from 'vue-router';
-import App from './App.vue';
+import Home from './Home.vue';
 import Project from './Project.vue';
 
 export const router = createRouter({
   history: createWebHashHistory(),
   routes: [
-    { path: '/', component: App },
+    { path: '/', component: Home },
     { path: '/project', component: Project },
   ],
 })
