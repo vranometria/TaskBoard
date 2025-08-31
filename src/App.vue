@@ -1,4 +1,8 @@
 <template>
-    <h1>💖 Hello World!</h1>
-    <p>Welcome to your Electron application.</p>
+    <Navigation />
+    <RouterView />
 </template>
+
+<script lang="ts" setup>
+import Navigation from './Navigation.vue';
+</script>
